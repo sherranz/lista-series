@@ -1,0 +1,780 @@
+{
+ "actualizada": "2026-12-29",
+ "series": [
+  {
+   "id": "la-casa-de-papel",
+   "title": "La casa de papel",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2017-01-01",
+   "sin": "Un hombre al que llaman el Profesor planea el atraco a la Fábrica de Moneda."
+  },
+  {
+   "id": "berlin",
+   "title": "Berlín",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "El ladrón de La casa de papel prepara un gran golpe años antes del atraco."
+  },
+  {
+   "id": "elite",
+   "title": "Élite",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Tres alumnos becados llegan a un colegio de ricos y todo acaba en un crimen."
+  },
+  {
+   "id": "stranger-things",
+   "title": "Stranger Things",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2016-01-01",
+   "sin": "Un niño desaparece en un pueblo de Indiana y sus amigos descubren algo sobrenatural."
+  },
+  {
+   "id": "miercoles",
+   "title": "Miércoles",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Misterio",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Miércoles Addams investiga misterios en su nuevo internado."
+  },
+  {
+   "id": "el-juego-del-calamar",
+   "title": "El juego del calamar",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "Corea del Sur",
+   "fecha": "2021-01-01",
+   "sin": "Personas endeudadas compiten en juegos infantiles en los que perder es morir."
+  },
+  {
+   "id": "the-crown",
+   "title": "The Crown",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2016-01-01",
+   "sin": "La vida de Isabel II y la monarquía británica a lo largo de décadas."
+  },
+  {
+   "id": "dark",
+   "title": "Dark",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Misterio"
+   ],
+   "pais": "Alemania",
+   "fecha": "2017-01-01",
+   "sin": "La desaparición de un niño destapa secretos de cuatro familias a través del tiempo."
+  },
+  {
+   "id": "black-mirror",
+   "title": "Black Mirror",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2016-01-01",
+   "sin": "Historias independientes sobre el lado oscuro de la tecnología."
+  },
+  {
+   "id": "los-bridgerton",
+   "title": "Los Bridgerton",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2020-01-01",
+   "sin": "Amores y cotilleos en la alta sociedad londinense de la Regencia."
+  },
+  {
+   "id": "adolescencia",
+   "title": "Adolescencia",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2025-01-01",
+   "sin": "Un chico de 13 años es detenido por el asesinato de una compañera."
+  },
+  {
+   "id": "mindhunter",
+   "title": "Mindhunter",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2017-01-01",
+   "sin": "Dos agentes del FBI entrevistan a asesinos para entender cómo piensan."
+  },
+  {
+   "id": "ozark",
+   "title": "Ozark",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2017-01-01",
+   "sin": "Un asesor financiero blanquea dinero para un cártel y arrastra a su familia."
+  },
+  {
+   "id": "narcos",
+   "title": "Narcos",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2015-01-01",
+   "sin": "El auge y caída de los grandes cárteles colombianos."
+  },
+  {
+   "id": "bojack-horseman",
+   "title": "BoJack Horseman",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Animación",
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2014-01-01",
+   "sin": "Un caballo, antigua estrella de la tele, intenta rehacer su vida."
+  },
+  {
+   "id": "arcane",
+   "title": "Arcane",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Animación",
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2021-01-01",
+   "sin": "Dos hermanas quedan en bandos opuestos de una ciudad dividida."
+  },
+  {
+   "id": "gambito-de-dama",
+   "title": "Gambito de dama",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2020-01-01",
+   "sin": "Una huérfana prodigio del ajedrez lucha contra sus adicciones."
+  },
+  {
+   "id": "emily-en-paris",
+   "title": "Emily en París",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2020-01-01",
+   "sin": "Una joven estadounidense se muda a París por trabajo."
+  },
+  {
+   "id": "muertos-s-l",
+   "title": "Muertos S.L.",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Guerra por el poder en una funeraria familiar."
+  },
+  {
+   "id": "los-crimenes-de-are",
+   "title": "Los crímenes de Åre",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "Suecia",
+   "fecha": "2025-01-01",
+   "sin": "Una policía investiga desapariciones y crímenes en una estación de esquí."
+  },
+  {
+   "id": "the-boys",
+   "title": "The Boys",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Un grupo se enfrenta a superhéroes corruptos."
+  },
+  {
+   "id": "reacher",
+   "title": "Reacher",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Crimen"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Un antiguo policía militar resuelve conspiraciones a su manera."
+  },
+  {
+   "id": "fallout",
+   "title": "Fallout",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Acción y aventura"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Supervivientes en un mundo devastado dos siglos después de la guerra nuclear."
+  },
+  {
+   "id": "reina-roja",
+   "title": "Reina Roja",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "La mujer más inteligente del mundo vuelve a investigar junto a un policía vasco."
+  },
+  {
+   "id": "el-senor-de-los-anillos-los-anillos-de-poder",
+   "title": "El Señor de los Anillos: Los anillos de poder",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Acción y aventura"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "La Segunda Edad de la Tierra Media y la forja de los anillos."
+  },
+  {
+   "id": "the-marvelous-mrs-maisel",
+   "title": "The Marvelous Mrs. Maisel",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2017-01-01",
+   "sin": "Un ama de casa neoyorquina de los años 50 se hace monologuista."
+  },
+  {
+   "id": "invencible",
+   "title": "Invencible",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Animación",
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2021-01-01",
+   "sin": "El hijo del superhéroe más poderoso descubre sus propios poderes."
+  },
+  {
+   "id": "jack-ryan",
+   "title": "Jack Ryan",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Bélica y política"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2018-01-01",
+   "sin": "Un analista de la CIA acaba en operaciones de campo."
+  },
+  {
+   "id": "fleabag",
+   "title": "Fleabag",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2016-01-01",
+   "sin": "Una mujer afronta el duelo y el caos de su vida con humor ácido."
+  },
+  {
+   "id": "good-omens",
+   "title": "Good Omens",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2019-01-01",
+   "sin": "Un ángel y un demonio intentan evitar el fin del mundo."
+  },
+  {
+   "id": "expediente-harry-bosch",
+   "title": "Expediente Harry Bosch",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2015-01-01",
+   "sin": "Un detective de homicidios de Los Ángeles que no se rinde."
+  },
+  {
+   "id": "el-verano-en-que-me-enamore",
+   "title": "El verano en que me enamoré",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Una adolescente se debate entre dos hermanos durante el verano."
+  },
+  {
+   "id": "maxton-hall",
+   "title": "Maxton Hall",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Alemania",
+   "fecha": "2024-01-01",
+   "sin": "Una becada y el heredero de una familia rica chocan en un colegio privado."
+  },
+  {
+   "id": "la-hora-del-diablo",
+   "title": "La hora del diablo",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2022-01-01",
+   "sin": "Una mujer despierta cada noche a la misma hora y se ve envuelta en crímenes."
+  },
+  {
+   "id": "lisbon-noir",
+   "title": "Lisbon Noir",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen"
+   ],
+   "pais": "Portugal",
+   "fecha": "2024-01-01",
+   "sin": "Policías y crímenes en las calles de Lisboa."
+  },
+  {
+   "id": "el-robo",
+   "title": "El robo",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2026-01-01",
+   "sin": "El atraco a una gestora de pensiones pone en apuros a sus empleados."
+  },
+  {
+   "id": "cochinas",
+   "title": "Cochinas",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2026-01-01",
+   "sin": "Una comedia alrededor de un videoclub de cine para adultos."
+  },
+  {
+   "id": "la-mesias",
+   "title": "La Mesías",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "Dos hermanos se reencuentran con una infancia marcada por el fanatismo de su madre."
+  },
+  {
+   "id": "antidisturbios",
+   "title": "Antidisturbios",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Seis antidisturbios son investigados tras un desahucio que acaba en muerte."
+  },
+  {
+   "id": "hierro",
+   "title": "Hierro",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2019-01-01",
+   "sin": "Una jueza investiga un asesinato en la isla de El Hierro."
+  },
+  {
+   "id": "rapa",
+   "title": "Rapa",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Un profesor y una sargento investigan una muerte en Galicia."
+  },
+  {
+   "id": "la-unidad",
+   "title": "La unidad",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Crimen"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Una unidad policial persigue a células yihadistas."
+  },
+  {
+   "id": "arde-madrid",
+   "title": "Arde Madrid",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "El servicio de Ava Gardner en el Madrid de los años 60."
+  },
+  {
+   "id": "verguenza",
+   "title": "Vergüenza",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2017-01-01",
+   "sin": "Una pareja que no deja de meter la pata."
+  },
+  {
+   "id": "poquita-fe",
+   "title": "Poquita fe",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "La vida cotidiana y sin épica de una pareja."
+  },
+  {
+   "id": "querer",
+   "title": "Querer",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Tras 30 años de matrimonio, una mujer denuncia a su marido."
+  },
+  {
+   "id": "los-anos-nuevos",
+   "title": "Los años nuevos",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Una pareja contada a través de diez nocheviejas."
+  },
+  {
+   "id": "celeste",
+   "title": "Celeste",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Una inspectora de Hacienda a punto de jubilarse sigue a una estrella de la música."
+  },
+  {
+   "id": "el-inmortal",
+   "title": "El inmortal",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "El ascenso de una banda de narcotraficantes en el Madrid de los 90."
+  },
+  {
+   "id": "la-peste",
+   "title": "La peste",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Crímenes en la Sevilla del siglo XVI azotada por la peste."
+  },
+  {
+   "id": "matar-a-un-oso",
+   "title": "Matar a un oso",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2026-12-10",
+   "sin": "La muerte de un oso en el Valle de Arán sacude a la comunidad."
+  },
+  {
+   "id": "por-cien-millones",
+   "title": "Por cien millones",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2026-03-26",
+   "sin": "Miniserie sobre el secuestro del futbolista Quini."
+  },
+  {
+   "id": "elsbeth",
+   "title": "Elsbeth",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Comedia"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Una abogada peculiar ayuda a resolver crímenes en Nueva York."
+  },
+  {
+   "id": "blue-lights",
+   "title": "Blue Lights",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2023-01-01",
+   "sin": "Policías novatos patrullando en Belfast."
+  },
+  {
+   "id": "ludwig",
+   "title": "Ludwig",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Comedia",
+    "Misterio"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2024-01-01",
+   "sin": "Un creador de pasatiempos suplanta a su gemelo policía."
+  },
+  {
+   "id": "the-chosen-los-elegidos",
+   "title": "The Chosen (Los elegidos)",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "La vida de Jesús contada a través de quienes le siguieron."
+  }
+ ]
+}
