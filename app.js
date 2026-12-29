@@ -20,7 +20,7 @@ const LISTA = 'https://raw.githubusercontent.com/sherranz/lista-series/main/list
 function meter(x) {
   if (!x.id || !x.title || !Array.isArray(x.plats)) return 0;
   const s = E.series[x.id];
-  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', alta: s?.alta || iso() };
+  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', tipo: x.tipo || 'serie', img: x.img || '', alta: s?.alta || iso() };
   return s ? 0 : 1;
 }
 
@@ -58,7 +58,7 @@ function pesos() {
   return m;
 }
 function elegir() {
-  const p = $('plat').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)));
+  const p = $('plat').value, k = $('tipo').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)) && (!k || (s.tipo || 'serie') === k));
   if (!q.length) return cur = null;
   const w = pesos(), n = Object.keys(E.votos).length;
   if (n < 4 || Math.random() * 100 < E.azar) { modo = n < 4 ? '' : 'azar'; cur = q[azarEn(q.length)].id; }
@@ -84,7 +84,7 @@ function vacio() {
   const v = $('vacio');
   if (buscando) v.innerHTML = '<h2>Buscando series…</h2>';
   else if (fallo) v.innerHTML = '<h2>No se puede descargar la lista</h2><p>Comprueba internet y vuelve a probar.</p><button class="lleno" id="otra">Reintentar</button>';
-  else v.innerHTML = `<h2>No quedan cartas</h2><p>${$('plat').value ? 'Prueba con otra plataforma o busca más.' : 'Ya las has votado todas.'}</p><button class="lleno" id="otra">Buscar más</button>`;
+  else v.innerHTML = `<h2>No quedan cartas</h2><p>${$('plat').value || $('tipo').value ? 'Prueba con otro filtro o busca más.' : 'Ya las has votado todas.'}</p><button class="lleno" id="otra">Buscar más</button>`;
 }
 function carta() {
   const c = $('carta'), s = cur && E.series[cur];
@@ -95,8 +95,9 @@ function carta() {
   const w = pesos(), top = s.g.filter(x => w[x] > 0).sort((a, b) => w[b] - w[a])[0];
   const v = E.votos[s.id];
   const por = s.nueva && s.nueva <= iso() && s.nueva >= iso(-90) ? 'Nueva temporada' : v ? 'La dejaste en indiferente: ¿y ahora?' : modo === 'azar' ? 'Carta al azar, a ver si cuela' : modo === 'gusto' && top ? 'Porque te va: ' + top.toLowerCase() : reciente(s) ? 'Novedad' : '';
-  c.innerHTML = `<div class="arte"><span class="pl">${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ' serie tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
+  c.innerHTML = `<div class="arte">${cartel(s)}<span class="pl">${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ({ pelicula: ' película', documental: ' documental' }[s.tipo] || ' serie') + ' tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
 }
+const cartel = s => /^https:\/\//.test(s.img || '') ? `<img src="${esc(s.img)}" alt="" draggable="false">` : '';
 const BUSCA = {
   'Netflix': q => 'https://www.netflix.com/search?q=' + q,
   'Prime Video': q => 'https://www.primevideo.com/search?phrase=' + q,
@@ -104,7 +105,7 @@ const BUSCA = {
 };
 const verEn = s => s.plats.filter(p => BUSCA[p]).map(p => `<a class="plano nf" target="_blank" rel="noopener" href="${BUSCA[p](encodeURIComponent(s.title))}">Ver en ${p}</a>`).join('');
 function listas() {
-  const fila = (s, a) => `<div class="fila"><div class="mini"></div><div><b>${esc(s.title)}</b><small>${esc([s.plats.join(', '), cuando(s)].filter(Boolean).join(' · '))}</small></div><div class="acc">${a}</div></div>`;
+  const fila = (s, a) => `<div class="fila"><div class="mini">${cartel(s)}</div><div><b>${esc(s.title)}</b><small>${esc([s.plats.join(', '), cuando(s)].filter(Boolean).join(' · '))}</small></div><div class="acc">${a}</div></div>`;
   const vs = Object.entries(E.votos).filter(([i]) => E.series[i]).sort((a, b) => b[1].ts - a[1].ts), ap = vs.filter(([, v]) => v.v === 'apunto');
   const bt = (i, c, t) => `<button class="plano" data-id="${i}" data-c="${c}">${t}</button>`;
   $('pend').innerHTML = ap.length ? ap.map(([i]) => { const s = E.series[i]; return fila(s, verEn(s) + bt(i, 'gusta', 'Vista, me gustó') + bt(i, 'igualsi', 'Vista, indiferente') + bt(i, 'disgusta', 'Vista, no me gustó') + bt(i, 'no', 'Quitar')); }).join('') : '<p>Aún no has apuntado ninguna. Desliza una carta a la derecha y aparecerá aquí.</p>';
@@ -145,7 +146,7 @@ c.onpointerup = fin; c.onpointercancel = fin;
 const tab = t => { document.body.dataset.tab = t; document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); scrollTo(0, 0); };
 document.querySelector('nav').onclick = e => { const t = e.target.dataset.t; if (t) tab(t); };
 window.atras = () => document.body.dataset.tab !== 'ver' && (tab('ver'), true); // boton Atras de Android
-$('plat').onchange = () => { elegir(); carta(); };
+$('plat').onchange = $('tipo').onchange = () => { elegir(); carta(); };
 $('pend').onclick = e => { const b = e.target.closest('button'); if (b) anotar(b.dataset.id, b.dataset.c); };
 $('hist').onchange = e => { anotar(e.target.dataset.id, e.target.value); if (!cur) { elegir(); carta(); } };
 const pinta = () => $('azarv').textContent = $('azar').value + ' de cada 100';
@@ -153,6 +154,12 @@ $('azar').value = E.azar; pinta();
 $('azar').oninput = () => { E.azar = +$('azar').value; pinta(); };
 $('azar').onchange = guardar;
 $('buscar').onclick = () => actualizar(true);
+$('reponer').onclick = () => {
+  const ids = Object.keys(E.votos).filter(i => E.votos[i].v === 'igualno');
+  for (const i of ids) delete E.votos[i];
+  guardar(); listas(); estado(); if (!cur) { elegir(); carta(); }
+  aviso(!ids.length ? 'No hay ninguna en indiferente sin ver' : ids.length === 1 ? '1 vuelve al mazo' : ids.length + ' vuelven al mazo');
+};
 $('vacio').onclick = e => { if (e.target.id === 'otra') actualizar(true); };
 document.addEventListener('visibilitychange', () => { if (!document.hidden) actualizar(); });
 

@@ -8,7 +8,7 @@
 <nav aria-label="Secciones"><button id="t-ver" data-t="ver">Descubrir</button><button id="t-lista" data-t="lista">Mi lista</button><button id="t-gustos" data-t="gustos">Gustos</button></nav></header>
 <main>
 <section id="ver" aria-label="Descubrir">
- <div class="filtro"><select id="plat" aria-label="Plataforma"><option value="">Todas</option><option>Netflix</option><option>Prime Video</option><option>Movistar Plus+</option></select><button class="plano" id="undo" disabled>Deshacer</button></div>
+ <div class="filtro"><select id="tipo" aria-label="Tipo"><option value="">Todo</option><option value="serie">Series</option><option value="pelicula">Películas</option><option value="documental">Documentales</option></select><select id="plat" aria-label="Plataforma"><option value="">Todas</option><option>Netflix</option><option>Prime Video</option><option>Movistar Plus+</option></select><button class="plano" id="undo" disabled>Deshacer</button></div>
  <div class="mazo"><div class="vacio" id="vacio"><h2>Barajando…</h2></div><article id="carta" hidden aria-live="polite"></article><div id="sello"></div></div>
  <div class="votos">
   <fieldset><legend>No la he visto</legend>
@@ -30,8 +30,9 @@
  <h3>Series nuevas</h3>
  <p id="estado"></p>
  <button class="plano" id="buscar">Buscar ahora</button>
+ <h3>Indiferentes sin ver</h3><button class="plano" id="reponer">Volver a ponerlas sin votar</button>
  <h3>Lo que ya has votado</h3><div id="hist"></div>
- <p class="creditos">La lista de series puede tener errores: comprueba la disponibilidad en cada plataforma.</p>
+ <p class="creditos">La lista de series puede tener errores: comprueba la disponibilidad en cada plataforma. Carteles de <a href="https://www.tvmaze.com">TVmaze</a> (CC BY-SA).</p>
 </section>
 </main></div>
 <div id="aviso" role="status" hidden></div>
