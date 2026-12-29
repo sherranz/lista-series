@@ -1,6 +1,6 @@
 # lista-series
 
-Lista de series disponibles en España, en `lista.json`. Se revisa una vez por semana.
+Lista de series disponibles en España, en `lista.json`. Se revisa todos los días.
 
 La disponibilidad puede tener errores o quedarse desfasada: compruébala en cada plataforma.
 
@@ -11,4 +11,4 @@ La disponibilidad puede tener errores o quedarse desfasada: compruébala en cada
 - `title`, `plats` (`Netflix`, `Prime Video`, `Movistar Plus+`), `g` (géneros), `pais`, `fecha` (estreno original; `AAAA-01-01` si solo se sabe el año), `sin` (sinopsis breve propia).
 
 ## Web
-`index.html`, `app.js`, `style.css` y `fonts/` son la app. La actualización semanal solo toca `lista.json`.
+`index.html`, `app.js`, `style.css` y `fonts/` son la app. La actualización diaria solo toca `lista.json`.
