@@ -20,7 +20,7 @@ const LISTA = 'https://raw.githubusercontent.com/sherranz/lista-series/main/list
 function meter(x) {
   if (!x.id || !x.title || !Array.isArray(x.plats)) return 0;
   const s = E.series[x.id];
-  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, alta: s?.alta || iso() };
+  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', alta: s?.alta || iso() };
   return s ? 0 : 1;
 }
 
@@ -58,7 +58,7 @@ function pesos() {
   return m;
 }
 function elegir() {
-  const p = $('plat').value, q = Object.values(E.series).filter(s => !E.votos[s.id] && (!p || s.plats.includes(p)));
+  const p = $('plat').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)));
   if (!q.length) return cur = null;
   const w = pesos(), n = Object.keys(E.votos).length;
   if (n < 4 || Math.random() * 100 < E.azar) { modo = n < 4 ? '' : 'azar'; cur = q[azarEn(q.length)].id; }
@@ -72,6 +72,12 @@ function elegir() {
 /* ---------- Pantallas ---------- */
 const aviso = t => { const a = $('aviso'); a.textContent = t; a.hidden = false; clearTimeout(aviso.t); aviso.t = setTimeout(() => a.hidden = true, 2600); };
 const dia = f => { const [a, m, d] = f.split('-').map(Number); return new Date(a, m - 1, d).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }); };
+/* Una serie votada vuelve al mazo si estrena temporada despues del voto, o si era
+   "indiferente, sin ver" y han pasado 30 dias. */
+const DIAS_INDIFERENTE = 30;
+const diaDe = ts => new Date(ts).toLocaleDateString('sv-SE');
+const conTemporada = (s, v) => !!s.nueva && s.nueva <= iso() && s.nueva > diaDe(v.ts);
+const pendiente = s => { const v = E.votos[s.id]; return !v || conTemporada(s, v) || (v.v === 'igualno' && Date.now() - v.ts >= DIAS_INDIFERENTE * 864e5); };
 const cuando = s => !s.fecha ? '' : futura(s) ? 'Se estrena el ' + dia(s.fecha) : reciente(s) ? 'Estrenada el ' + dia(s.fecha) : s.fecha.slice(0, 4);
 
 function vacio() {
@@ -87,7 +93,8 @@ function carta() {
   if (!s) return vacio();
   $('vista').querySelectorAll('button').forEach(b => b.disabled = futura(s));
   const w = pesos(), top = s.g.filter(x => w[x] > 0).sort((a, b) => w[b] - w[a])[0];
-  const por = modo === 'azar' ? 'Carta al azar, a ver si cuela' : modo === 'gusto' && top ? 'Porque te va: ' + top.toLowerCase() : reciente(s) ? 'Novedad' : '';
+  const v = E.votos[s.id];
+  const por = s.nueva && s.nueva <= iso() && s.nueva >= iso(-90) ? 'Nueva temporada' : v ? 'La dejaste en indiferente: ¿y ahora?' : modo === 'azar' ? 'Carta al azar, a ver si cuela' : modo === 'gusto' && top ? 'Porque te va: ' + top.toLowerCase() : reciente(s) ? 'Novedad' : '';
   c.innerHTML = `<div class="arte"><span class="pl">${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ' serie tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
 }
 const BUSCA = {
@@ -106,7 +113,7 @@ function listas() {
   $('barras').innerHTML = w.length ? w.map(([k, x]) => `<div class="barra"><span>${esc(k)}</span><div><i class="${x > 0 ? 'mas' : ''}" style="width:${Math.min(50, Math.abs(x) / 2 * 50)}%;${x > 0 ? 'left' : 'right'}:50%"></i></div></div>`).join('') + '<div class="ejes"><span>Menos</span><span>Más</span></div>' : '<p>Vota unas cuantas cartas y aquí verás qué géneros te van.</p>';
 }
 function estado() {
-  const q = Object.keys(E.series).filter(i => !E.votos[i]).length;
+  const q = Object.values(E.series).filter(pendiente).length;
   $('estado').textContent = buscando ? 'Buscando…' : fallo ? 'No se ha podido descargar la lista.' : (E.ultima ? 'Última búsqueda: ' + (E.ultima === iso() ? 'hoy' : dia(E.ultima)) + '. ' : '') + `Quedan ${q} cartas por votar.`;
   $('buscar').disabled = buscando;
 }
@@ -118,14 +125,14 @@ function votar(v) {
   if (!cur || vuela) return;
   if (document.querySelector(`.votos [data-v=${v}]`).disabled) { aviso('Aún no se ha estrenado'); return carta(); }
   vuela = true; const c = $('carta'), [x, y] = DIR[v];
-  pila.push(cur); $('undo').disabled = false;
+  pila.push([cur, E.votos[cur]]); $('undo').disabled = false;
   $('sello').textContent = V[v][0]; $('sello').style.opacity = 1;
   c.classList.add('suelta'); c.style.transform = `translate(${x * 130}%,${y * 130}%) rotate(${x * 18}deg)`; c.style.opacity = 0;
   anotar(cur, v);
   setTimeout(() => { vuela = false; elegir(); carta(); }, 300);
 }
 document.querySelector('.votos').onclick = e => { const b = e.target.closest('button'); if (b) votar(b.dataset.v); };
-$('undo').onclick = () => { if (vuela) return; const id = pila.pop(); $('undo').disabled = !pila.length; if (!id) return; cur = id; modo = ''; anotar(id, ''); carta(); };
+$('undo').onclick = () => { if (vuela) return; const [id, antes] = pila.pop() || []; $('undo').disabled = !pila.length; if (!id) return; cur = id; modo = ''; if (antes) E.votos[id] = antes; else delete E.votos[id]; guardar(); listas(); estado(); carta(); };
 
 const c = $('carta');
 const hacia = (x, y) => Math.max(Math.abs(x), Math.abs(y)) < 70 ? '' : Math.abs(x) >= Math.abs(y) ? (x > 0 ? 'apunto' : 'no') : (y < 0 ? 'gusta' : 'disgusta');

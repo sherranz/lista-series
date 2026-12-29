@@ -251,7 +251,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2020-01-01",
-   "sin": "Una joven estadounidense se muda a París por trabajo."
+   "sin": "Una joven estadounidense se muda a París por trabajo.",
+   "nueva": "2026-12-24"
   },
   {
    "id": "muertos-s-l",
@@ -278,7 +279,8 @@
    ],
    "pais": "Suecia",
    "fecha": "2025-01-01",
-   "sin": "Una policía investiga desapariciones y crímenes en una estación de esquí."
+   "sin": "Una policía investiga desapariciones y crímenes en una estación de esquí.",
+   "nueva": "2026-12-27"
   },
   {
    "id": "the-boys",
@@ -459,7 +461,8 @@
    ],
    "pais": "Alemania",
    "fecha": "2024-01-01",
-   "sin": "Una becada y el heredero de una familia rica chocan en un colegio privado."
+   "sin": "Una becada y el heredero de una familia rica chocan en un colegio privado.",
+   "nueva": "2026-12-09"
   },
   {
    "id": "la-hora-del-diablo",
@@ -474,7 +477,8 @@
    ],
    "pais": "Reino Unido",
    "fecha": "2022-01-01",
-   "sin": "Una mujer despierta cada noche a la misma hora y se ve envuelta en crímenes."
+   "sin": "Una mujer despierta cada noche a la misma hora y se ve envuelta en crímenes.",
+   "nueva": "2026-12-04"
   },
   {
    "id": "lisbon-noir",
@@ -487,7 +491,8 @@
    ],
    "pais": "Portugal",
    "fecha": "2024-01-01",
-   "sin": "Policías y crímenes en las calles de Lisboa."
+   "sin": "Policías y crímenes en las calles de Lisboa.",
+   "nueva": "2026-12-20"
   },
   {
    "id": "el-robo",
@@ -732,7 +737,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2024-01-01",
-   "sin": "Una abogada peculiar ayuda a resolver crímenes en Nueva York."
+   "sin": "Una abogada peculiar ayuda a resolver crímenes en Nueva York.",
+   "nueva": "2026-12-02"
   },
   {
    "id": "blue-lights",
@@ -746,7 +752,8 @@
    ],
    "pais": "Reino Unido",
    "fecha": "2023-01-01",
-   "sin": "Policías novatos patrullando en Belfast."
+   "sin": "Policías novatos patrullando en Belfast.",
+   "nueva": "2026-12-16"
   },
   {
    "id": "ludwig",
@@ -774,7 +781,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
-   "sin": "La vida de Jesús contada a través de quienes le siguieron."
+   "sin": "La vida de Jesús contada a través de quienes le siguieron.",
+   "nueva": "2026-12-23"
   }
  ]
 }
