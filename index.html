@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Match de series</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icono-512.png"><meta name="theme-color" content="#ffd23f"><link rel="stylesheet" href="style.css"></head><body data-tab="ver">
+<div id="app">
+<header><h1>Match de series</h1>
+<nav aria-label="Secciones"><button id="t-ver" data-t="ver">Descubrir</button><button id="t-lista" data-t="lista">Mi lista</button><button id="t-gustos" data-t="gustos">Gustos</button></nav></header>
+<main>
+<section id="ver" aria-label="Descubrir">
+ <div class="filtro"><select id="plat" aria-label="Plataforma"><option value="">Todas</option><option>Netflix</option><option>Prime Video</option><option>Movistar Plus+</option></select><button class="plano" id="undo" disabled>Deshacer</button></div>
+ <div class="mazo"><div class="vacio" id="vacio"><h2>Barajando…</h2></div><article id="carta" hidden aria-live="polite"></article><div id="sello"></div></div>
+ <div class="votos">
+  <fieldset><legend>No la he visto</legend>
+   <button data-v="no"><i><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></i>No la apunto</button>
+   <button data-v="igualno"><i><svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"/></svg></i>Indiferente</button>
+   <button data-v="apunto" class="si"><i><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5zM12 7v5M9.500 9.500h5"/></svg></i>La apunto</button></fieldset>
+  <fieldset id="vista"><legend>Ya la he visto</legend>
+   <button data-v="disgusta"><i><svg viewBox="0 0 24 24"><path d="M7 14V4H3v10zM7 13l4 8c2 0 3-1 3-3v-3h5c1 0 2-1 2-2l-1-7c0-1-1-2-2-2H7"/></svg></i>No me gustó</button>
+   <button data-v="igualsi"><i><svg viewBox="0 0 24 24"><path d="M5 9h14M5 15h14"/></svg></i>Indiferente</button>
+   <button data-v="gusta" class="si"><i><svg viewBox="0 0 24 24"><path d="M7 10v10H3V10zM7 11l4-8c2 0 3 1 3 3v3h5c1 0 2 1 2 2l-1 7c0 1-1 2-2 2H7"/></svg></i>Me gustó</button></fieldset>
+ </div>
+</section>
+<section id="lista"><h2>Mi lista</h2><div id="pend"></div></section>
+<section id="gustos"><h2>Gustos</h2>
+ <div id="barras"></div>
+ <h3>Afinar</h3>
+ <label for="azar">Cartas al azar: <span id="azarv"></span></label>
+ <input type="range" id="azar" min="0" max="100" step="5" value="25">
+ <h3>Series nuevas</h3>
+ <p id="estado"></p>
+ <button class="plano" id="buscar">Buscar ahora</button>
+ <h3>Lo que ya has votado</h3><div id="hist"></div>
+ <p class="creditos">La lista de series puede tener errores: comprueba la disponibilidad en cada plataforma.</p>
+</section>
+</main></div>
+<div id="aviso" role="status" hidden></div>
+<script src="app.js"></script>
+</body></html>
