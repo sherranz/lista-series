@@ -783,6 +783,1000 @@
    "fecha": "2019-01-01",
    "sin": "La vida de Jesús contada a través de quienes le siguieron.",
    "nueva": "2026-12-23"
+  },
+  {
+   "id": "sex-education",
+   "title": "Sex Education",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2019-01-01",
+   "sin": "Un adolescente tímido monta en el instituto una consulta sobre sexo."
+  },
+  {
+   "id": "house-of-cards",
+   "title": "House of Cards",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama",
+    "Bélica y política"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2013-01-01",
+   "sin": "Un congresista sin escrúpulos conspira para llegar a lo más alto."
+  },
+  {
+   "id": "orange-is-the-new-black",
+   "title": "Orange Is the New Black",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2013-01-01",
+   "sin": "La vida de una mujer de clase acomodada en una cárcel federal."
+  },
+  {
+   "id": "la-maldicion-de-hill-house",
+   "title": "La maldición de Hill House",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2018-01-01",
+   "sin": "Unos hermanos marcados por la casa encantada de su infancia."
+  },
+  {
+   "id": "the-witcher",
+   "title": "The Witcher",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Acción y aventura"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Un cazador de monstruos en un mundo al borde de la guerra."
+  },
+  {
+   "id": "lupin",
+   "title": "Lupin",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "Francia",
+   "fecha": "2021-01-01",
+   "sin": "Un ladrón inspirado en Arsène Lupin busca vengar a su padre."
+  },
+  {
+   "id": "alice-in-borderland",
+   "title": "Alice in Borderland",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Acción y aventura"
+   ],
+   "pais": "Japón",
+   "fecha": "2020-01-01",
+   "sin": "Un joven despierta en un Tokio vacío donde hay que jugar para vivir."
+  },
+  {
+   "id": "kingdom",
+   "title": "Kingdom",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "Corea del Sur",
+   "fecha": "2019-01-01",
+   "sin": "Intrigas y una epidemia de muertos vivientes en la Corea antigua."
+  },
+  {
+   "id": "las-chicas-del-cable",
+   "title": "Las chicas del cable",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2017-01-01",
+   "sin": "Cuatro telefonistas buscan su libertad en el Madrid de los años 20."
+  },
+  {
+   "id": "machos-alfa",
+   "title": "Machos alfa",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Cuatro amigos cuarentones intentan adaptarse a los nuevos tiempos."
+  },
+  {
+   "id": "valeria",
+   "title": "Valeria",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Una escritora en crisis y sus tres amigas en Madrid."
+  },
+  {
+   "id": "intimidad",
+   "title": "Intimidad",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "La filtración de un vídeo sexual sacude la vida de una política."
+  },
+  {
+   "id": "el-cuerpo-en-llamas",
+   "title": "El cuerpo en llamas",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "El crimen de la Guardia Urbana de Barcelona convertido en ficción."
+  },
+  {
+   "id": "la-chica-de-nieve",
+   "title": "La chica de nieve",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "Una periodista investiga la desaparición de una niña en Málaga."
+  },
+  {
+   "id": "1899",
+   "title": "1899",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Misterio",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Alemania",
+   "fecha": "2022-01-01",
+   "sin": "Extraños sucesos en un barco de emigrantes rumbo a América."
+  },
+  {
+   "id": "the-umbrella-academy",
+   "title": "The Umbrella Academy",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Hermanos con poderes se reúnen para evitar el apocalipsis."
+  },
+  {
+   "id": "muneca-rusa",
+   "title": "Muñeca rusa",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Una mujer muere y revive una y otra vez la noche de su cumpleaños."
+  },
+  {
+   "id": "creedme",
+   "title": "Creedme",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Dos detectives reabren el caso de una joven a la que nadie creyó."
+  },
+  {
+   "id": "bebe-reno",
+   "title": "Bebé reno",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2024-01-01",
+   "sin": "Un cómico sufre el acoso de una mujer a la que invitó a un té."
+  },
+  {
+   "id": "ripley",
+   "title": "Ripley",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Un estafador viaja a Italia y codicia la vida de otro."
+  },
+  {
+   "id": "el-problema-de-los-3-cuerpos",
+   "title": "El problema de los 3 cuerpos",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Científicos ante una amenaza que viene de muy lejos."
+  },
+  {
+   "id": "one-piece",
+   "title": "One Piece",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "Un joven pirata reúne tripulación para buscar un gran tesoro."
+  },
+  {
+   "id": "bronca",
+   "title": "Bronca",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "Un incidente de tráfico desata una guerra entre dos desconocidos."
+  },
+  {
+   "id": "la-diplomatica",
+   "title": "La diplomática",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama",
+    "Bélica y política"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "La nueva embajadora de Estados Unidos en Londres lidia con una crisis."
+  },
+  {
+   "id": "el-abogado-del-lincoln",
+   "title": "El abogado del Lincoln",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Un abogado de Los Ángeles que trabaja desde su coche."
+  },
+  {
+   "id": "heartstopper",
+   "title": "Heartstopper",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Reino Unido",
+   "fecha": "2022-01-01",
+   "sin": "Dos compañeros de instituto pasan de amigos a algo más."
+  },
+  {
+   "id": "el-agente-nocturno",
+   "title": "El agente nocturno",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "Un agente del FBI destapa una conspiración en la Casa Blanca."
+  },
+  {
+   "id": "sandman",
+   "title": "Sandman",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "El señor de los sueños escapa de su cautiverio y rehace su reino."
+  },
+  {
+   "id": "la-rueda-del-tiempo",
+   "title": "La rueda del tiempo",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Acción y aventura"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2021-01-01",
+   "sin": "Una maga guía a unos jóvenes, uno de los cuales puede salvar el mundo."
+  },
+  {
+   "id": "upload",
+   "title": "Upload",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2020-01-01",
+   "sin": "Tras morir, un joven sigue viviendo en un paraíso virtual de pago."
+  },
+  {
+   "id": "hunters",
+   "title": "Hunters",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Crimen"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2020-01-01",
+   "sin": "Un grupo persigue a nazis ocultos en el Nueva York de los 70."
+  },
+  {
+   "id": "mr-mrs-smith",
+   "title": "Mr. & Mrs. Smith",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Comedia"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Dos desconocidos se hacen pasar por matrimonio para trabajar como espías."
+  },
+  {
+   "id": "la-lista-final",
+   "title": "La lista final",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Un militar investiga la emboscada que acabó con su unidad."
+  },
+  {
+   "id": "citadel",
+   "title": "Citadel",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "Dos espías sin memoria se enfrentan a una organización secreta."
+  },
+  {
+   "id": "gen-v",
+   "title": "Gen V",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "Jóvenes con poderes compiten en una universidad del universo de The Boys."
+  },
+  {
+   "id": "carnival-row",
+   "title": "Carnival Row",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Crimen"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Crímenes en una ciudad donde conviven humanos y criaturas fantásticas."
+  },
+  {
+   "id": "homecoming",
+   "title": "Homecoming",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Drama",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2018-01-01",
+   "sin": "Una antigua terapeuta reconstruye lo que pasó en un centro para soldados."
+  },
+  {
+   "id": "the-man-in-the-high-castle",
+   "title": "The Man in the High Castle",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2015-01-01",
+   "sin": "Un mundo en el que el Eje ganó la Segunda Guerra Mundial."
+  },
+  {
+   "id": "goliath",
+   "title": "Goliath",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2016-01-01",
+   "sin": "Un abogado caído en desgracia se enfrenta a su antiguo bufete."
+  },
+  {
+   "id": "transparent",
+   "title": "Transparent",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2014-01-01",
+   "sin": "Una familia cambia cuando el padre anuncia que es una mujer trans."
+  },
+  {
+   "id": "hanna",
+   "title": "Hanna",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2019-01-01",
+   "sin": "Una chica criada en el bosque huye de una agencia que la persigue."
+  },
+  {
+   "id": "la-periferica",
+   "title": "La periférica",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Ciencia ficción y fantasía",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2022-01-01",
+   "sin": "Un videojuego resulta ser una puerta al futuro."
+  },
+  {
+   "id": "todos-quieren-a-daisy-jones",
+   "title": "Todos quieren a Daisy Jones",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2023-01-01",
+   "sin": "El ascenso y ruptura de una banda de rock en los años 70."
+  },
+  {
+   "id": "el-cid",
+   "title": "El Cid",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Los primeros años de Rodrigo Díaz de Vivar."
+  },
+  {
+   "id": "un-asunto-privado",
+   "title": "Un asunto privado",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Crimen"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Una joven de buena familia persigue a un asesino en la Galicia de los 40."
+  },
+  {
+   "id": "sin-huellas",
+   "title": "Sin huellas",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia",
+    "Crimen"
+   ],
+   "pais": "España",
+   "fecha": "2023-01-01",
+   "sin": "Dos limpiadoras se ven metidas en un crimen en Alicante."
+  },
+  {
+   "id": "operacion-marea-negra",
+   "title": "Operación Marea Negra",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Acción y aventura"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "La travesía de un narcosubmarino por el Atlántico."
+  },
+  {
+   "id": "zorro",
+   "title": "Zorro",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Acción y aventura"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "El héroe enmascarado regresa a la California del siglo XIX."
+  },
+  {
+   "id": "cross",
+   "title": "Cross",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "2024-01-01",
+   "sin": "Un detective y psicólogo forense caza a un asesino en Washington."
+  },
+  {
+   "id": "la-zona",
+   "title": "La Zona",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2017-01-01",
+   "sin": "Crímenes en una zona aislada tras un accidente nuclear."
+  },
+  {
+   "id": "gigantes",
+   "title": "Gigantes",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Tres hermanos al frente de un clan del narcotráfico en Madrid."
+  },
+  {
+   "id": "el-embarcadero",
+   "title": "El embarcadero",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2019-01-01",
+   "sin": "Una mujer descubre la doble vida de su marido tras su muerte."
+  },
+  {
+   "id": "la-linea-invisible",
+   "title": "La línea invisible",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Bélica y política"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Cómo ETA llegó a cometer su primer asesinato."
+  },
+  {
+   "id": "justo-antes-de-cristo",
+   "title": "Justo antes de Cristo",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2019-01-01",
+   "sin": "Un patricio romano es enviado a una guarnición en Tracia."
+  },
+  {
+   "id": "matar-al-padre",
+   "title": "Matar al padre",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Un padre controlador y su familia a lo largo de los años."
+  },
+  {
+   "id": "skam-espana",
+   "title": "Skam España",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "La vida de un grupo de adolescentes de Madrid."
+  },
+  {
+   "id": "dime-quien-soy",
+   "title": "Dime quién soy",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Bélica y política"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Un periodista reconstruye la azarosa vida de su bisabuela."
+  },
+  {
+   "id": "la-fortuna",
+   "title": "La Fortuna",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2021-01-01",
+   "sin": "Un joven diplomático pelea por recuperar un tesoro hundido."
+  },
+  {
+   "id": "reyes-de-la-noche",
+   "title": "Reyes de la noche",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2021-01-01",
+   "sin": "La guerra de la radio deportiva nocturna en los años 80."
+  },
+  {
+   "id": "libertad",
+   "title": "Libertad",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2021-01-01",
+   "sin": "Una bandolera huye con su hijo en la España del siglo XIX."
+  },
+  {
+   "id": "todos-mienten",
+   "title": "Todos mienten",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Un vídeo comprometido destapa los secretos de un vecindario acomodado."
+  },
+  {
+   "id": "garcia",
+   "title": "¡García!",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Misterio"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Un agente criogenizado en la posguerra despierta en la actualidad."
+  },
+  {
+   "id": "apagon",
+   "title": "Apagón",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Ciencia ficción y fantasía"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "Cinco historias tras un gran apagón provocado por una tormenta solar."
+  },
+  {
+   "id": "mira-lo-que-has-hecho",
+   "title": "Mira lo que has hecho",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "La paternidad según el cómico Berto Romero."
+  },
+  {
+   "id": "el-dia-de-manana",
+   "title": "El día de mañana",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Un joven buscavidas acaba de confidente en la Barcelona de los 60."
+  },
+  {
+   "id": "felix",
+   "title": "Félix",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Misterio",
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2018-01-01",
+   "sin": "Un profesor busca en Andorra a una mujer desaparecida."
+  },
+  {
+   "id": "en-el-corredor-de-la-muerte",
+   "title": "En el corredor de la muerte",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2019-01-01",
+   "sin": "La historia de Pablo Ibar, español condenado a muerte en Florida."
+  },
+  {
+   "id": "nasdrovia",
+   "title": "Nasdrovia",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Crimen"
+   ],
+   "pais": "España",
+   "fecha": "2020-01-01",
+   "sin": "Dos abogados abren un restaurante ruso y acaban entre mafiosos."
+  },
+  {
+   "id": "marbella",
+   "title": "Marbella",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Crimen",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Un abogado al servicio de las mafias de la Costa del Sol."
+  },
+  {
+   "id": "galgos",
+   "title": "Galgos",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2024-01-01",
+   "sin": "Una familia se disputa el control de su empresa."
+  },
+  {
+   "id": "yakarta",
+   "title": "Yakarta",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2025-01-01",
+   "sin": "Un entrenador de bádminton venido a menos busca una segunda oportunidad."
+  },
+  {
+   "id": "la-cancion",
+   "title": "La canción",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2025-01-01",
+   "sin": "La historia del La, la, la y la España de Eurovisión de 1968."
   }
  ]
 }
