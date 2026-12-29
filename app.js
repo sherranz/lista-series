@@ -90,11 +90,17 @@ function carta() {
   const por = modo === 'azar' ? 'Carta al azar, a ver si cuela' : modo === 'gusto' && top ? 'Porque te va: ' + top.toLowerCase() : reciente(s) ? 'Novedad' : '';
   c.innerHTML = `<div class="arte"><span class="pl">${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ' serie tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
 }
+const BUSCA = {
+  'Netflix': q => 'https://www.netflix.com/search?q=' + q,
+  'Prime Video': q => 'https://www.primevideo.com/search?phrase=' + q,
+  'Movistar Plus+': q => 'https://www.google.com/search?q=site%3Amovistarplus.es+' + q,
+};
+const verEn = s => s.plats.filter(p => BUSCA[p]).map(p => `<a class="plano nf" target="_blank" rel="noopener" href="${BUSCA[p](encodeURIComponent(s.title))}">Ver en ${p}</a>`).join('');
 function listas() {
   const fila = (s, a) => `<div class="fila"><div class="mini"></div><div><b>${esc(s.title)}</b><small>${esc([s.plats.join(', '), cuando(s)].filter(Boolean).join(' · '))}</small></div><div class="acc">${a}</div></div>`;
   const vs = Object.entries(E.votos).filter(([i]) => E.series[i]).sort((a, b) => b[1].ts - a[1].ts), ap = vs.filter(([, v]) => v.v === 'apunto');
   const bt = (i, c, t) => `<button class="plano" data-id="${i}" data-c="${c}">${t}</button>`;
-  $('pend').innerHTML = ap.length ? ap.map(([i]) => { const s = E.series[i]; return fila(s, (s.plats.includes('Netflix') ? `<a class="plano nf" href="https://www.netflix.com/search?q=${encodeURIComponent(s.title)}">Buscar en Netflix</a>` : '') + bt(i, 'gusta', 'Vista, me gustó') + bt(i, 'igualsi', 'Vista, indiferente') + bt(i, 'disgusta', 'Vista, no me gustó') + bt(i, 'no', 'Quitar')); }).join('') : '<p>Aún no has apuntado ninguna. Desliza una carta a la derecha y aparecerá aquí.</p>';
+  $('pend').innerHTML = ap.length ? ap.map(([i]) => { const s = E.series[i]; return fila(s, verEn(s) + bt(i, 'gusta', 'Vista, me gustó') + bt(i, 'igualsi', 'Vista, indiferente') + bt(i, 'disgusta', 'Vista, no me gustó') + bt(i, 'no', 'Quitar')); }).join('') : '<p>Aún no has apuntado ninguna. Desliza una carta a la derecha y aparecerá aquí.</p>';
   $('hist').innerHTML = vs.length ? vs.map(([i, v]) => fila(E.series[i], `<select data-id="${i}" aria-label="Voto">${Object.keys(V).map(k => `<option value="${k}"${k === v.v ? ' selected' : ''}>${V[k][0]}</option>`).join('')}<option value="">Borrar voto</option></select>`)).join('') : '<p>Todavía nada.</p>';
   const w = Object.entries(pesos()).filter(([k]) => !k.startsWith('País')).sort((a, b) => b[1] - a[1]);
   $('barras').innerHTML = w.length ? w.map(([k, x]) => `<div class="barra"><span>${esc(k)}</span><div><i class="${x > 0 ? 'mas' : ''}" style="width:${Math.min(50, Math.abs(x) / 2 * 50)}%;${x > 0 ? 'left' : 'right'}:50%"></i></div></div>`).join('') + '<div class="ejes"><span>Menos</span><span>Más</span></div>' : '<p>Vota unas cuantas cartas y aquí verás qué géneros te van.</p>';
