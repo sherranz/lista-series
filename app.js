@@ -20,7 +20,7 @@ const LISTA = 'https://raw.githubusercontent.com/sherranz/lista-series/main/list
 function meter(x) {
   if (!x.id || !x.title || !Array.isArray(x.plats)) return 0;
   const s = E.series[x.id];
-  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', tipo: x.tipo || 'serie', img: x.img || '', alta: s?.alta || iso() };
+  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', tipo: x.tipo || 'serie', img: x.img || '', urls: x.urls || {}, alta: s?.alta || iso() };
   return s ? 0 : 1;
 }
 
@@ -95,7 +95,7 @@ function carta() {
   const w = pesos(), top = s.g.filter(x => w[x] > 0).sort((a, b) => w[b] - w[a])[0];
   const v = E.votos[s.id];
   const por = s.nueva && s.nueva <= iso() && s.nueva >= iso(-90) ? 'Nueva temporada' : v ? 'La dejaste en indiferente: ¿y ahora?' : modo === 'azar' ? 'Carta al azar, a ver si cuela' : modo === 'gusto' && top ? 'Porque te va: ' + top.toLowerCase() : reciente(s) ? 'Novedad' : '';
-  c.innerHTML = `<div class="arte">${cartel(s)}<span class="pl">${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ({ pelicula: ' película', documental: ' documental' }[s.tipo] || ' serie') + ' tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
+  c.innerHTML = `<div class="arte">${cartel(s)}<span class="pl">${tipoDe(s)} · ${esc(s.plats.join(' · '))}</span></div><div class="txt"><h2>${esc(s.title)}</h2><p class="meta">${esc([s.g.join(', '), s.pais, s.temp && (s.temp === 1 ? '1 temporada' : s.temp + ' temporadas')].filter(Boolean).join(' · '))}</p><p class="sin">${esc(s.sin || 'Sin sinopsis en español.')}</p>${s.reparto ? `<p class="rep">Con ${esc(s.reparto)}</p>` : ''}<p class="rep">${esc([cuando(s), s.nota && 'Nota ' + s.nota.toFixed(1).replace('.', ',')].filter(Boolean).join(' · '))} · <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(s.title + ({ pelicula: ' película', documental: ' documental' }[s.tipo] || ' serie') + ' tráiler')}">Tráiler</a></p>${por ? `<p class="porque">${esc(por)}</p>` : ''}</div>`;
 }
 const cartel = s => /^https:\/\//.test(s.img || '') ? `<img src="${esc(s.img)}" alt="" draggable="false">` : '';
 const BUSCA = {
@@ -103,9 +103,13 @@ const BUSCA = {
   'Prime Video': q => 'https://www.primevideo.com/search?phrase=' + q,
   'Movistar Plus+': q => 'https://www.google.com/search?q=site%3Amovistarplus.es+' + q,
 };
-const verEn = s => s.plats.filter(p => BUSCA[p]).map(p => `<a class="plano nf" target="_blank" rel="noopener" href="${BUSCA[p](encodeURIComponent(s.title))}">Ver en ${p}</a>`).join('');
+/* Ficha directa si la lista la trae y es de la web de esa plataforma; si no, busqueda. */
+const WEB = { 'Netflix': /^https:\/\/www\.netflix\.com\//, 'Prime Video': /^https:\/\/www\.primevideo\.com\//, 'Movistar Plus+': /^https:\/\/www\.movistarplus\.es\// };
+const enlace = (s, p) => WEB[p].test(s.urls?.[p] || '') ? esc(s.urls[p]) : BUSCA[p](encodeURIComponent(s.title));
+const tipoDe = s => ({ pelicula: 'Película', documental: 'Documental' }[s.tipo] || 'Serie');
+const verEn = s => s.plats.filter(p => BUSCA[p]).map(p => `<a class="plano nf" target="_blank" rel="noopener" href="${enlace(s, p)}">Ver en ${p}</a>`).join('');
 function listas() {
-  const fila = (s, a) => `<div class="fila"><div class="mini">${cartel(s)}</div><div><b>${esc(s.title)}</b><small>${esc([s.plats.join(', '), cuando(s)].filter(Boolean).join(' · '))}</small></div><div class="acc">${a}</div></div>`;
+  const fila = (s, a) => `<div class="fila"><div class="mini">${cartel(s)}</div><div><b>${esc(s.title)}</b><small>${esc([tipoDe(s), s.plats.join(', '), cuando(s)].filter(Boolean).join(' · '))}</small></div><div class="acc">${a}</div></div>`;
   const vs = Object.entries(E.votos).filter(([i]) => E.series[i]).sort((a, b) => b[1].ts - a[1].ts), ap = vs.filter(([, v]) => v.v === 'apunto');
   const bt = (i, c, t) => `<button class="plano" data-id="${i}" data-c="${c}">${t}</button>`;
   $('pend').innerHTML = ap.length ? ap.map(([i]) => { const s = E.series[i]; return fila(s, verEn(s) + bt(i, 'gusta', 'Vista, me gustó') + bt(i, 'igualsi', 'Vista, indiferente') + bt(i, 'disgusta', 'Vista, no me gustó') + bt(i, 'no', 'Quitar')); }).join('') : '<p>Aún no has apuntado ninguna. Desliza una carta a la derecha y aparecerá aquí.</p>';

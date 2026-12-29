@@ -1903,7 +1903,8 @@
    ],
    "pais": "México",
    "fecha": "2018-01-01",
-   "sin": "El año de una trabajadora del hogar en el México de los 70."
+   "sin": "El año de una trabajadora del hogar en el México de los 70.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/8/85/Roma_theatrical_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "el-irlandes",
@@ -1918,7 +1919,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
-   "sin": "Un sicario repasa su vida al servicio de la mafia."
+   "sin": "Un sicario repasa su vida al servicio de la mafia.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/8/80/The_Irishman_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "historia-de-un-matrimonio",
@@ -1932,7 +1934,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
-   "sin": "Una pareja intenta divorciarse sin destrozarse."
+   "sin": "Una pareja intenta divorciarse sin destrozarse.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/5/55/MarriageStoryPoster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "la-sociedad-de-la-nieve",
@@ -1947,7 +1950,8 @@
    ],
    "pais": "España",
    "fecha": "2023-01-01",
-   "sin": "Los supervivientes del accidente aéreo de los Andes."
+   "sin": "Los supervivientes del accidente aéreo de los Andes.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/7/76/Society_of_the_Snow_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "sin-novedad-en-el-frente",
@@ -1962,7 +1966,8 @@
    ],
    "pais": "Alemania",
    "fecha": "2022-01-01",
-   "sin": "Un joven soldado descubre el horror de la Primera Guerra Mundial."
+   "sin": "Un joven soldado descubre el horror de la Primera Guerra Mundial.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/c/c3/All_quiet_on_the_western_front_%282022_film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "no-mires-arriba",
@@ -1977,7 +1982,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2021-01-01",
-   "sin": "Dos astrónomos intentan avisar de un cometa y nadie escucha."
+   "sin": "Dos astrónomos intentan avisar de un cometa y nadie escucha.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/5/5c/Don%27t_Look_Up_2021_film.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "klaus",
@@ -1993,7 +1999,8 @@
    ],
    "pais": "España",
    "fecha": "2019-01-01",
-   "sin": "Un cartero desastroso y un juguetero solitario dan origen a una leyenda."
+   "sin": "Un cartero desastroso y un juguetero solitario dan origen a una leyenda.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/2/26/Klaus_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "el-poder-del-perro",
@@ -2007,7 +2014,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2021-01-01",
-   "sin": "Un ranchero cruel la toma con la nueva familia de su hermano."
+   "sin": "Un ranchero cruel la toma con la nueva familia de su hermano.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/6/6d/The_Power_of_the_Dog_%28film%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "mank",
@@ -2021,7 +2029,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2020-01-01",
-   "sin": "El guionista de Ciudadano Kane mientras escribe la película."
+   "sin": "El guionista de Ciudadano Kane mientras escribe la película.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/f/f8/Mank.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "los-dos-papas",
@@ -2036,7 +2045,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
-   "sin": "Las conversaciones entre Benedicto XVI y el futuro papa Francisco."
+   "sin": "Las conversaciones entre Benedicto XVI y el futuro papa Francisco.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/0/02/The_Two_Popes_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "a-traves-de-mi-ventana",
@@ -2065,7 +2075,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2022-01-01",
-   "sin": "El detective Benoit Blanc investiga en la isla de un millonario."
+   "sin": "El detective Benoit Blanc investiga en la isla de un millonario.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/6/62/Glass_Onion_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "nimona",
@@ -2081,7 +2092,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2023-01-01",
-   "sin": "Un caballero caído en desgracia se alía con una joven que cambia de forma."
+   "sin": "Un caballero caído en desgracia se alía con una joven que cambia de forma.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/f/f5/Nimona_poster.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "culpa-mia",
@@ -2095,7 +2107,8 @@
    ],
    "pais": "España",
    "fecha": "2023-01-01",
-   "sin": "Dos hermanastros que no se soportan acaban atraídos."
+   "sin": "Dos hermanastros que no se soportan acaban atraídos.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/7/70/My_Fault_%28film%29_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "culpa-tuya",
@@ -2123,7 +2136,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
-   "sin": "Un batería pierde el oído y tiene que rehacer su vida."
+   "sin": "Un batería pierde el oído y tiene que rehacer su vida.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/1/11/Sound_of_Metal_poster.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "la-guerra-del-manana",
@@ -2138,7 +2152,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2021-01-01",
-   "sin": "Un profesor es reclutado para combatir en una guerra del futuro."
+   "sin": "Un profesor es reclutado para combatir en una guerra del futuro.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/6/60/The_Tomorrow_War_%282021_film%29_official_theatrical_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "rojo-blanco-y-sangre-azul",
@@ -2153,7 +2168,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2023-01-01",
-   "sin": "El hijo de la presidenta de Estados Unidos y un príncipe se enamoran."
+   "sin": "El hijo de la presidenta de Estados Unidos y un príncipe se enamoran.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/3/3d/Red_white_and_royal_blue_film.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "la-idea-de-tenerte",
@@ -2168,7 +2184,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2024-01-01",
-   "sin": "Una madre soltera inicia un romance con un cantante mucho más joven."
+   "sin": "Una madre soltera inicia un romance con un cantante mucho más joven.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/f/f7/The_Idea_of_You_film_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "road-house-de-profesion-duro",
@@ -2182,7 +2199,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2024-01-01",
-   "sin": "Un exluchador trabaja de portero en un bar problemático."
+   "sin": "Un exluchador trabaja de portero en un bar problemático.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/3/37/Road_House_2024_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "saltburn",
@@ -2197,7 +2215,8 @@
    ],
    "pais": "Reino Unido",
    "fecha": "2023-01-01",
-   "sin": "Un estudiante pasa el verano en la mansión de su compañero rico."
+   "sin": "Un estudiante pasa el verano en la mansión de su compañero rico.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/5/52/Saltburn_Film_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "nuestro-planeta",
@@ -2226,7 +2245,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2020-01-01",
-   "sin": "Antiguos empleados de tecnológicas explican cómo enganchan las redes."
+   "sin": "Antiguos empleados de tecnológicas explican cómo enganchan las redes.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/2/27/Social_dilemma_xlg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "lo-que-el-pulpo-me-enseno",
@@ -2240,7 +2260,8 @@
    ],
    "pais": "Sudáfrica",
    "fecha": "2020-01-01",
-   "sin": "Un buceador entabla relación con un pulpo."
+   "sin": "Un buceador entabla relación con un pulpo.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/0/06/My_Octopus_Teacher_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "icarus",
@@ -2255,7 +2276,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2017-01-01",
-   "sin": "Una investigación sobre dopaje acaba destapando un escándalo mundial."
+   "sin": "Una investigación sobre dopaje acaba destapando un escándalo mundial.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/3/3a/Icarus_%282017_film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "enmienda-xiii",
@@ -2270,7 +2292,8 @@
    ],
    "pais": "Estados Unidos",
    "fecha": "2016-01-01",
-   "sin": "Raza y sistema penitenciario en Estados Unidos."
+   "sin": "Raza y sistema penitenciario en Estados Unidos.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/6/6b/13th_%28film%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "el-timador-de-tinder",
@@ -2285,7 +2308,8 @@
    ],
    "pais": "Reino Unido",
    "fecha": "2022-01-01",
-   "sin": "Varias mujeres cuentan cómo las estafó un falso millonario."
+   "sin": "Varias mujeres cuentan cómo las estafó un falso millonario.",
+   "img": "https://upload.wikimedia.org/wikipedia/en/c/ca/Tinder_swindler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
   },
   {
    "id": "making-a-murderer",
