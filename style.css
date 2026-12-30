@@ -89,3 +89,30 @@ body{-webkit-tap-highlight-color:transparent}
 
 .prox{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px}
 .prox input{width:20px;height:20px;accent-color:var(--hot)}
+
+/* Movil: Descubrir cabe entero en la pantalla; la carta ocupa lo que sobra. */
+@media(max-width:899px){
+ body[data-tab=ver] #app{height:100dvh;min-height:520px;padding:8px 12px 10px;gap:6px}
+ body[data-tab=ver] main{display:flex;flex-direction:column;min-height:0}
+ body[data-tab=ver] #ver{display:flex;flex-direction:column;flex:1;min-height:0;margin:0 auto}
+ body[data-tab=ver] .mazo{flex:1;height:auto;min-height:170px}
+ body[data-tab=ver] header{gap:2px 12px}
+ body[data-tab=ver] h1{font-size:20px}
+ body[data-tab=ver] nav button{min-height:36px}
+ .filtro{margin-bottom:8px;gap:6px}
+ .filtro select{min-width:0;flex:1;min-height:38px;padding:0 8px;font-size:14px}
+ .filtro .plano{min-height:38px;padding:0 10px;font-size:14px}
+ .prox{min-height:30px;font-size:14px}
+ #carta .arte{flex:1 1 0;min-height:40px}
+ #carta .txt{flex:0 1 auto;max-height:68%;overflow:hidden;padding:8px 14px 10px}
+ #carta .txt h2{font-size:22px}
+ #carta .txt p{margin-top:4px}
+ #carta .sin{-webkit-line-clamp:3}
+ .votos{margin-top:8px;gap:4px}
+ .votos legend{font-size:13px;padding-bottom:2px}
+ .votos button{min-height:48px;padding:4px 2px;font-size:13px;border-radius:14px}
+}
+@media(max-width:899px) and (max-height:700px){
+ #carta .sin{-webkit-line-clamp:2}
+ #carta .rep:not(:last-of-type){display:none}
+}
