@@ -1,5 +1,5 @@
 {
- "actualizada": "2026-12-29",
+ "actualizada": "2026-12-30",
  "series": [
   {
    "id": "la-casa-de-papel",
@@ -14,7 +14,10 @@
    "pais": "España",
    "fecha": "2017-01-01",
    "sin": "Un hombre al que llaman el Profesor planea el atraco a la Fábrica de Moneda.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/376/940830.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/376/940830.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/us-es/title/80192098"
+   }
   },
   {
    "id": "berlin",
@@ -59,7 +62,10 @@
    "pais": "Estados Unidos",
    "fecha": "2016-01-01",
    "sin": "Un niño desaparece en un pueblo de Indiana y sus amigos descubren algo sobrenatural.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/595/1489169.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/es-en/title/80057281"
+   }
   },
   {
    "id": "miercoles",
@@ -90,7 +96,10 @@
    "pais": "Corea del Sur",
    "fecha": "2021-01-01",
    "sin": "Personas endeudadas compiten en juegos infantiles en los que perder es morir.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/576/1440521.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/576/1440521.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/es/TITLE/81040344"
+   }
   },
   {
    "id": "the-crown",
@@ -178,7 +187,10 @@
    "pais": "Estados Unidos",
    "fecha": "2017-01-01",
    "sin": "Dos agentes del FBI entrevistan a asesinos para entender cómo piensan.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253490.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/501/1253490.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/title/80114855"
+   }
   },
   {
    "id": "ozark",
@@ -193,7 +205,10 @@
    "pais": "Estados Unidos",
    "fecha": "2017-01-01",
    "sin": "Un asesor financiero blanquea dinero para un cártel y arrastra a su familia.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/398/996611.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/398/996611.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/title/80117552"
+   }
   },
   {
    "id": "narcos",
@@ -316,7 +331,10 @@
    "pais": "Estados Unidos",
    "fecha": "2019-01-01",
    "sin": "Un grupo se enfrenta a superhéroes corruptos.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1547768.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/619/1547768.jpg",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/-/es/detail/The-Boys/0S1FYJ3LY9KTL9C7WFFAGA9F6F"
+   }
   },
   {
    "id": "reacher",
@@ -331,7 +349,10 @@
    "pais": "Estados Unidos",
    "fecha": "2022-01-01",
    "sin": "Un antiguo policía militar resuelve conspiraciones a su manera.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/636/1591350.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/636/1591350.jpg",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/-/es/detail/0RTZ57DQ6PBHH29UN5JS7U7CW4"
+   }
   },
   {
    "id": "fallout",
@@ -391,7 +412,10 @@
    "pais": "Estados Unidos",
    "fecha": "2017-01-01",
    "sin": "Un ama de casa neoyorquina de los años 50 se hace monologuista.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/456/1141825.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/456/1141825.jpg",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/detail/0ST9PQYI4J74DLFZ6H2RTYKD78"
+   }
   },
   {
    "id": "invencible",
@@ -571,7 +595,10 @@
    "pais": "España",
    "fecha": "2023-01-01",
    "sin": "Dos hermanos se reencuentran con una infancia marcada por el fanatismo de su madre.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/477/1193746.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/477/1193746.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/la-mesias/ficha?tipo=E&id=2069501"
+   }
   },
   {
    "id": "antidisturbios",
@@ -586,7 +613,10 @@
    "pais": "España",
    "fecha": "2020-01-01",
    "sin": "Seis antidisturbios son investigados tras un desahucio que acaba en muerte.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/279/698224.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/279/698224.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/antidisturbios/ficha?tipo=E&id=1540605"
+   }
   },
   {
    "id": "hierro",
@@ -601,7 +631,10 @@
    "pais": "España",
    "fecha": "2019-01-01",
    "sin": "Una jueza investiga un asesinato en la isla de El Hierro.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/203/508069.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/203/508069.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/hierro/ficha?tipo=E&id=1528925"
+   }
   },
   {
    "id": "rapa",
@@ -616,7 +649,10 @@
    "pais": "España",
    "fecha": "2022-01-01",
    "sin": "Un profesor y una sargento investigan una muerte en Galicia.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/409/1023866.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/409/1023866.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/rapa/ficha?tipo=E&id=1891981"
+   }
   },
   {
    "id": "la-unidad",
@@ -645,7 +681,10 @@
    "pais": "España",
    "fecha": "2018-01-01",
    "sin": "El servicio de Ava Gardner en el Madrid de los años 60.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/469/1174633.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/469/1174633.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/arde-madrid/ficha?tipo=E&id=1519863"
+   }
   },
   {
    "id": "verguenza",
@@ -673,7 +712,10 @@
    "pais": "España",
    "fecha": "2023-01-01",
    "sin": "La vida cotidiana y sin épica de una pareja.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/467/1169037.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/467/1169037.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/poquita-fe/ficha?tipo=E&id=1672261"
+   }
   },
   {
    "id": "querer",
@@ -716,7 +758,10 @@
    "pais": "España",
    "fecha": "2024-01-01",
    "sin": "Una inspectora de Hacienda a punto de jubilarse sigue a una estrella de la música.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1360461.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/544/1360461.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/celeste/ficha?tipo=E&id=2198086"
+   }
   },
   {
    "id": "el-inmortal",
@@ -746,7 +791,10 @@
    "pais": "España",
    "fecha": "2018-01-01",
    "sin": "Crímenes en la Sevilla del siglo XVI azotada por la peste.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/167/419934.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/167/419934.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/la-peste/ficha?tipo=E&id=1425332"
+   }
   },
   {
    "id": "matar-a-un-oso",
@@ -1537,7 +1585,10 @@
    "pais": "España",
    "fecha": "2022-01-01",
    "sin": "La travesía de un narcosubmarino por el Atlántico.",
-   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/396/990542.jpg"
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/396/990542.jpg",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/-/es/detail/0JY1YHOQIMS7NL8GQW5G2KTK0U"
+   }
   },
   {
    "id": "zorro",
@@ -2414,6 +2465,154 @@
    "pais": "España",
    "fecha": "2021-01-01",
    "sin": "La carrera y la figura de Raphael."
+  },
+  {
+   "id": "friends",
+   "title": "Friends",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "Estados Unidos",
+   "fecha": "1994-01-01",
+   "sin": "Seis amigos comparten casa, café y líos en Nueva York.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/41/104565.jpg"
+  },
+  {
+   "id": "la-casa-de-las-flores",
+   "title": "La casa de las flores",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia",
+    "Drama"
+   ],
+   "pais": "México",
+   "fecha": "2018-01-01",
+   "sin": "Los secretos de una familia acomodada que vive de su floristería.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/249/624365.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/title/80160935"
+   }
+  },
+  {
+   "id": "paquita-salas",
+   "title": "Paquita Salas",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2016-01-01",
+   "sin": "Una representante de actores venida a menos intenta levantar cabeza.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/80/202390.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/title/80195828"
+   }
+  },
+  {
+   "id": "sky-rojo",
+   "title": "Sky Rojo",
+   "plats": [
+    "Netflix"
+   ],
+   "g": [
+    "Acción y aventura",
+    "Drama"
+   ],
+   "pais": "España",
+   "fecha": "2021-01-01",
+   "sin": "Tres mujeres huyen del club en el que eran explotadas.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/599/1498200.jpg",
+   "urls": {
+    "Netflix": "https://www.netflix.com/title/81012637"
+   }
+  },
+  {
+   "id": "aqui-no-hay-quien-viva",
+   "title": "Aquí no hay quien viva",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2003-01-01",
+   "sin": "Los vecinos de un edificio de Madrid, a bronca diaria.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/469/1172617.jpg",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/-/es/detail/Aqu%C3%AD-no-hay-quien-viva/0IE8SUDA4W1Z5J97WZOF6QM1UN"
+   }
+  },
+  {
+   "id": "supernormal",
+   "title": "Supernormal",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2021-01-01",
+   "sin": "Una alta ejecutiva de banca hace malabares entre el trabajo y la familia.",
+   "img": "https://static.tvmaze.com/uploads/images/medium_portrait/397/992921.jpg",
+   "urls": {
+    "Movistar Plus+": "https://www.movistarplus.es/series/supernormal/ficha?tipo=E&id=1529043"
+   }
+  },
+  {
+   "id": "operacion-marea-negra-la-travesia-suicida",
+   "title": "Operación Marea Negra: La travesía suicida",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Documental",
+    "Crimen"
+   ],
+   "pais": "España",
+   "fecha": "2022-01-01",
+   "sin": "El primer narcosubmarino que llegó a Europa, contado en cuatro capítulos.",
+   "tipo": "documental",
+   "urls": {
+    "Prime Video": "https://www.primevideo.com/detail/0H6CVWKJK3HJ9IUV3N80YVZSSW"
+   }
+  },
+  {
+   "id": "arriba-tutto",
+   "title": "Arriba Tutto",
+   "plats": [
+    "Prime Video"
+   ],
+   "g": [
+    "Comedia"
+   ],
+   "pais": "España",
+   "fecha": "2026-01-01",
+   "sin": "Película de José Mota, en la plataforma tras su paso por cines.",
+   "tipo": "pelicula"
+  },
+  {
+   "id": "palestina-36",
+   "title": "Palestina 36",
+   "plats": [
+    "Movistar Plus+"
+   ],
+   "g": [
+    "Drama",
+    "Bélica y política"
+   ],
+   "pais": "Palestina",
+   "fecha": "2025-01-01",
+   "sin": "Drama de Annemarie Jacir ambientado en la Palestina de 1936.",
+   "tipo": "pelicula"
   }
  ]
 }
