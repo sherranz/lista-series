@@ -20,7 +20,7 @@ const LISTA = 'https://raw.githubusercontent.com/sherranz/lista-series/main/list
 function meter(x) {
   if (!x.id || !x.title || !Array.isArray(x.plats)) return 0;
   const s = E.series[x.id];
-  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.nueva || '', tipo: x.tipo || 'serie', img: x.img || '', urls: x.urls || {}, alta: s?.alta || iso() };
+  E.series[x.id] = { id: x.id, title: x.title, sin: x.sin || '', g: x.g || [], pais: x.pais || '', fecha: x.fecha || '', plats: x.plats, nueva: x.proxima && x.proxima <= iso() ? x.proxima : x.nueva || '', proxima: x.proxima || '', tipo: x.tipo || 'serie', img: x.img || '', urls: x.urls || {}, alta: s?.alta || iso() };
   return s ? 0 : 1;
 }
 
@@ -58,9 +58,9 @@ function pesos() {
   return m;
 }
 function elegir() {
-  const p = $('plat').value, k = $('tipo').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)) && (!k || (s.tipo || 'serie') === k) && (!$('prox').checked || futura(s)));
+  const p = $('plat').value, k = $('tipo').value, q = Object.values(E.series).filter(s => ($('prox').checked ? vienePronto(s) && E.votos[s.id]?.prox !== estreno(s) : pendiente(s)) && (!p || s.plats.includes(p)) && (!k || (s.tipo || 'serie') === k));
   if (!q.length) return cur = null;
-  if ($('prox').checked) { modo = ''; return cur = q.sort((a, b) => a.fecha.localeCompare(b.fecha))[0].id; }
+  if ($('prox').checked) { modo = ''; return cur = q.sort((a, b) => estreno(a).localeCompare(estreno(b)))[0].id; }
   const w = pesos(), n = Object.keys(E.votos).length;
   if (n < 4 || Math.random() * 100 < E.azar) { modo = n < 4 ? '' : 'azar'; cur = q[azarEn(q.length)].id; }
   else {
@@ -79,7 +79,10 @@ const DIAS_INDIFERENTE = 30;
 const diaDe = ts => new Date(ts).toLocaleDateString('sv-SE');
 const conTemporada = (s, v) => !!s.nueva && s.nueva <= iso() && s.nueva > diaDe(v.ts);
 const pendiente = s => { const v = E.votos[s.id]; return !v || conTemporada(s, v) || (v.v === 'igualno' && Date.now() - v.ts >= DIAS_INDIFERENTE * 864e5); };
-const cuando = s => !s.fecha ? '' : futura(s) ? 'Se estrena el ' + dia(s.fecha) : reciente(s) ? 'Estrenada el ' + dia(s.fecha) : s.fecha.slice(0, 4);
+/* Proximos estrenos: titulos sin estrenar y temporadas anunciadas (aunque la serie ya este votada). */
+const vienePronto = s => futura(s) || (s.proxima || '') > iso();
+const estreno = s => (s.proxima || '') > iso() ? s.proxima : s.fecha;
+const cuando = s => (s.proxima || '') > iso() ? 'Nueva temporada el ' + dia(s.proxima) : !s.fecha ? '' : futura(s) ? 'Se estrena el ' + dia(s.fecha) : reciente(s) ? 'Estrenada el ' + dia(s.fecha) : s.fecha.slice(0, 4);
 
 function vacio() {
   const v = $('vacio');
@@ -125,7 +128,7 @@ function estado() {
 }
 
 /* ---------- Votar ---------- */
-function anotar(id, v) { if (v) E.votos[id] = { v, ts: Date.now() }; else delete E.votos[id]; guardar(); listas(); estado(); }
+function anotar(id, v) { if (v) E.votos[id] = { v, ts: Date.now(), prox: E.series[id] && estreno(E.series[id]) }; else delete E.votos[id]; guardar(); listas(); estado(); }
 const DIR = { apunto: [1, 0], no: [-1, 0], gusta: [0, -1], disgusta: [0, 1], igualno: [0, 0], igualsi: [0, 0] };
 function votar(v) {
   if (!cur || vuela) return;

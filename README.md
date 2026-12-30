@@ -11,6 +11,7 @@ La disponibilidad puede tener errores o quedarse desfasada: compruébala en cada
 - `tipo` (opcional): `pelicula` o `documental`; sin él es una serie.
 - `img` (opcional): URL https del cartel (TMDB, TVmaze o Wikipedia).
 - `urls` (opcional): ficha directa por plataforma, p. ej. `{"Netflix": "https://www.netflix.com/title/…"}`. Solo URLs que hayan salido en una búsqueda; dominios `www.netflix.com`, `www.primevideo.com` o `www.movistarplus.es`.
+- `proxima` (opcional): AAAA-MM-DD de una temporada anunciada. Los títulos sin estrenar se ponen con su `fecha` futura.
 - `id`: no cambiar nunca (los votos se guardan con él).
 - `title`, `plats` (`Netflix`, `Prime Video`, `Movistar Plus+`), `g` (géneros), `pais`, `fecha` (estreno original; `AAAA-01-01` si solo se sabe el año), `sin` (sinopsis breve; las de ids `tmdb-…` vienen de TMDB).
 
