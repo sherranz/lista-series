@@ -3,7 +3,7 @@
 
 :root{color-scheme:light dark;--bg:light-dark(#ffd23f,#241336);--ink:light-dark(#21112f,#fff3d6);--card:light-dark(#fffaf0,#35204b);--soft:light-dark(#f2bd17,#442b5e);--hot:#e8305a}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%;overscroll-behavior:none}
+html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
 button,select,textarea,input{font:inherit;color:inherit}
