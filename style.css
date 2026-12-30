@@ -86,3 +86,6 @@ body{-webkit-tap-highlight-color:transparent}
 .vacio form{display:grid;gap:10px}
 .lleno{border:0;background:var(--hot);color:#fff;min-height:48px;border-radius:24px;padding:0 18px;font-weight:700}
 .creditos{font-size:13px;margin-top:28px}
+
+.prox{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px}
+.prox input{width:20px;height:20px;accent-color:var(--hot)}

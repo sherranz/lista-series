@@ -8,6 +8,7 @@
 <nav aria-label="Secciones"><button id="t-ver" data-t="ver">Descubrir</button><button id="t-lista" data-t="lista">Mi lista</button><button id="t-gustos" data-t="gustos">Gustos</button></nav></header>
 <main>
 <section id="ver" aria-label="Descubrir">
+ <label class="prox"><input type="checkbox" id="prox"> Solo próximos estrenos</label>
  <div class="filtro"><select id="tipo" aria-label="Tipo"><option value="">Todo</option><option value="serie">Series</option><option value="pelicula">Películas</option><option value="documental">Documentales</option></select><select id="plat" aria-label="Plataforma"><option value="">Todas</option><option>Netflix</option><option>Prime Video</option><option>Movistar Plus+</option></select><button class="plano" id="undo" disabled>Deshacer</button></div>
  <div class="mazo"><div class="vacio" id="vacio"><h2>Barajando…</h2></div><article id="carta" hidden aria-live="polite"></article><div id="sello"></div></div>
  <div class="votos">

@@ -58,8 +58,9 @@ function pesos() {
   return m;
 }
 function elegir() {
-  const p = $('plat').value, k = $('tipo').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)) && (!k || (s.tipo || 'serie') === k));
+  const p = $('plat').value, k = $('tipo').value, q = Object.values(E.series).filter(s => pendiente(s) && (!p || s.plats.includes(p)) && (!k || (s.tipo || 'serie') === k) && (!$('prox').checked || futura(s)));
   if (!q.length) return cur = null;
+  if ($('prox').checked) { modo = ''; return cur = q.sort((a, b) => a.fecha.localeCompare(b.fecha))[0].id; }
   const w = pesos(), n = Object.keys(E.votos).length;
   if (n < 4 || Math.random() * 100 < E.azar) { modo = n < 4 ? '' : 'azar'; cur = q[azarEn(q.length)].id; }
   else {
@@ -84,7 +85,7 @@ function vacio() {
   const v = $('vacio');
   if (buscando) v.innerHTML = '<h2>Buscando series…</h2>';
   else if (fallo) v.innerHTML = '<h2>No se puede descargar la lista</h2><p>Comprueba internet y vuelve a probar.</p><button class="lleno" id="otra">Reintentar</button>';
-  else v.innerHTML = `<h2>No quedan cartas</h2><p>${$('plat').value || $('tipo').value ? 'Prueba con otro filtro o busca más.' : 'Ya las has votado todas.'}</p><button class="lleno" id="otra">Buscar más</button>`;
+  else v.innerHTML = `<h2>No quedan cartas</h2><p>${$('prox').checked ? 'No hay próximos estrenos en la lista.' : $('plat').value || $('tipo').value ? 'Prueba con otro filtro o busca más.' : 'Ya las has votado todas.'}</p><button class="lleno" id="otra">Buscar más</button>`;
 }
 function carta() {
   const c = $('carta'), s = cur && E.series[cur];
@@ -150,7 +151,7 @@ c.onpointerup = fin; c.onpointercancel = fin;
 const tab = t => { document.body.dataset.tab = t; document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t)); scrollTo(0, 0); };
 document.querySelector('nav').onclick = e => { const t = e.target.dataset.t; if (t) tab(t); };
 window.atras = () => document.body.dataset.tab !== 'ver' && (tab('ver'), true); // boton Atras de Android
-$('plat').onchange = $('tipo').onchange = () => { elegir(); carta(); };
+$('plat').onchange = $('tipo').onchange = $('prox').onchange = () => { elegir(); carta(); };
 $('pend').onclick = e => { const b = e.target.closest('button'); if (b) anotar(b.dataset.id, b.dataset.c); };
 $('hist').onchange = e => { anotar(e.target.dataset.id, e.target.value); if (!cur) { elegir(); carta(); } };
 const pinta = () => $('azarv').textContent = $('azar').value + ' de cada 100';
